@@ -1,3 +1,8 @@
 ## About Me
-I'm Durssa Albert and I'm from Eden Prairie, Minnesota.
+I'm Durssa Albert and I'm from Eden Prairie, Minnesota. I plan on going to the University of Minnesota - Twin Cities in the coming fall. 
 I've been working on developing apps since January 2020. As time passed, I've done work with learning the Swift programming language and learning how to design my own assets, e.g. character designs and logos. 
+## My Work
+My first original game is called Whammer Hammer. In the game, the main character is a guy named Leon. His hometown of Mallet (pronounced MAL-AY) is being overun by monsters taking the form of inanimate objects Leon has to defeat the monsters with the help of his trusy Whammer Hammer. The game works in a similar aspect to Cookie Clicker where the player clicks on the main hammer button to "wham" on their enemies. There are multiple different enemies that player faces in their journey. The first enemy is a nail called Whammer. The second enemy is screw called Winder. The third enemy is a spring called Whoopa The last enemy is a whack a mole called Wuzzy Once the player reaches and defeats the last enemy, they win! There is also an difficulty setting with 3 different options consisting of Easy, Medium, and Hard. This game is not completed by any means and I will continue to work on it as times goes by!
+## Struggles
+One of my earlier versions of this game was called Koopa Krusher where the player clicked the screen to whack a Koopa, an enemy from Super Mario Bros., out of its shell. There wasn't really much to it. I was motivated to make the app but with all original assets for multiple reasons. One of which being that I could practice designing my own characters and assets.
+## Future Endeavors
