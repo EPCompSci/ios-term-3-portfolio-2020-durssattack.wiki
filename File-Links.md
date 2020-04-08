@@ -1,5 +1,7 @@
 File Links
 ### Assets
+[App Icon](https://github.com/EPCompSci/ios-term-3-portfolio-2020-durssattack/blob/master/Whammer%20Hammer%201.1.1/Whammer%20Hammer%201.1.1/Assets.xcassets/AppIcon.appiconset/Icon.png?raw=true)
+
 [Leon Sprite](https://github.com/EPCompSci/ios-term-3-portfolio-2020-durssattack/blob/master/Whammer%20Hammer%201.1.1/Whammer%20Hammer%201.1.1/Assets.xcassets/Leon%20Sprite.imageset/Leon%20Sprite.png?raw=true)
 
 [Win Sprite](https://github.com/EPCompSci/ios-term-3-portfolio-2020-durssattack/blob/master/Whammer%20Hammer%201.1.1/Whammer%20Hammer%201.1.1/Assets.xcassets/WinWin.imageset/WinWin.png?raw=true)
@@ -33,4 +35,11 @@ File Links
 [Wuzzy Sprite-Flat](https://github.com/EPCompSci/ios-term-3-portfolio-2020-durssattack/blob/master/Whammer%20Hammer%201.1.1/Whammer%20Hammer%201.1.1/Assets.xcassets/Wuzzy%20SpriteFlat-1.imageset/Wuzzy%20SpriteFlat.png?raw=true)
 
 ### Code
+[Main View Controller](https://github.com/EPCompSci/ios-term-3-portfolio-2020-durssattack/blob/master/Whammer%20Hammer%201.1.1/Whammer%20Hammer%201.1.1/ViewController.swift)
+
+[Title Screen View Controller](https://github.com/EPCompSci/ios-term-3-portfolio-2020-durssattack/blob/master/Whammer%20Hammer%201.1.1/Whammer%20Hammer%201.1.1/TitleScreenViewController.swift)
+
+[Story Screen View Controller](https://github.com/EPCompSci/ios-term-3-portfolio-2020-durssattack/blob/master/Whammer%20Hammer%201.1.1/Whammer%20Hammer%201.1.1/StoryViewController.swift)
+
+[Difficulty Selection View Controller](https://github.com/EPCompSci/ios-term-3-portfolio-2020-durssattack/blob/master/Whammer%20Hammer%201.1.1/Whammer%20Hammer%201.1.1/OptionsViewController.swift)
 
